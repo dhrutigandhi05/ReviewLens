@@ -7,3 +7,4 @@ jupyter
 ipykernel
 pytest
 joblib
+google-play-scraper
