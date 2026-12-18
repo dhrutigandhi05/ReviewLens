@@ -10,3 +10,11 @@ LABEL_MAP = {
     "UE": "user_experience",
     "RT": "general_rating"
 }
+
+def clean_text(text):
+    if pd.isna(text):
+        return ""
+
+    text = " ".join(text.split())
+    return text
+
